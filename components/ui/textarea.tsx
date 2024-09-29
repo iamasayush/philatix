@@ -1,10 +1,7 @@
 import * as React from "react";
+import { cn } from "@/lib/utils";
 
-import { cn } from "@/lib/utils"; // Utility function for merging class names.
-
-export interface TextareaProps extends React.TextareaHTMLAttributes<HTMLTextAreaElement> {} // Extending default textarea props.
-
-const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
+const Textarea = React.forwardRef<HTMLTextAreaElement, React.TextareaHTMLAttributes<HTMLTextAreaElement>>(
   ({ className, ...props }, ref) => {
     return (
       <textarea
@@ -18,8 +15,6 @@ const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
     );
   }
 );
-
-// Setting displayName for better developer experience.
 Textarea.displayName = "Textarea";
 
 export { Textarea };
