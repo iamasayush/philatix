@@ -49,10 +49,12 @@ export default function ProfilePageComponent() {
           </Card>
           <div className="space-y-6">
             <Tabs defaultValue="collections">
-              <TabsList className="grid w-full grid-cols-3">
+              <TabsList className="grid w-full grid-cols-4">
                 <TabsTrigger value="collections">Collections</TabsTrigger>
                 <TabsTrigger value="activities">Activities</TabsTrigger>
                 <TabsTrigger value="badges">Badges</TabsTrigger>
+                <TabsTrigger value="Communities">Badges</TabsTrigger>
+
               </TabsList>
               <TabsContent value="collections">
                 <Card>
@@ -109,6 +111,41 @@ export default function ProfilePageComponent() {
                 </Card>
               </TabsContent>
               <TabsContent value="badges">
+                <Card>
+                  <CardHeader>
+                    <CardTitle>My Badges</CardTitle>
+                    <CardDescription>Achievements and recognitions</CardDescription>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="grid grid-cols-3 gap-4">
+                      <div className="flex flex-col items-center">
+                        <div className="w-16 h-16 rounded-full bg-yellow-400 flex items-center justify-center mb-2">
+                          <PersonIcon className="w-8 h-8 text-white" />
+                        </div>
+                        <span className="text-sm text-center">Top Contributor</span>
+                      </div>
+                      <div className="flex flex-col items-center">
+                        <div className="w-16 h-16 rounded-full bg-blue-400 flex items-center justify-center mb-2">
+                          <GlobeIcon className="w-8 h-8 text-white" />
+                        </div>
+                        <span className="text-sm text-center">Global Collector</span>
+                      </div>
+                      <div className="flex flex-col items-center">
+                        <div className="w-16 h-16 rounded-full bg-green-400 flex items-center justify-center mb-2">
+                          <CalendarIcon className="w-8 h-8 text-white" />
+                        </div>
+                        <span className="text-sm text-center">1 Year Member</span>
+                      </div>
+                    </div>
+                  </CardContent>
+                  <CardFooter>
+                    <Button variant="outline" className="w-full">View All Badges</Button>
+                  </CardFooter>
+                </Card>
+              </TabsContent>
+
+
+              <TabsContent value="communities">
                 <Card>
                   <CardHeader>
                     <CardTitle>My Badges</CardTitle>

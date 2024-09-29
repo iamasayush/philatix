@@ -1,7 +1,7 @@
 'use client'
 
 import React from 'react'
-import { Calendar, Search, ChevronRight, Eye, Users } from 'lucide-react'
+import { Calendar, Search/* , ChevronRight */, Eye, Users } from 'lucide-react'
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Card, CardContent, CardFooter } from "@/components/ui/card"

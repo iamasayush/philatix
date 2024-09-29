@@ -7,7 +7,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
 
-import { Calendar, Image, Search, Upload, Users, Book, Star, Trophy, MessageSquare } from 'lucide-react'
+import { Calendar, Search, Upload, Users } from 'lucide-react'
 import Footer from '@/components/Footer'
 import Navbar from '@/components/Navbar'
 import Link from 'next/link'
@@ -172,7 +172,7 @@ export default function Homepage() {
             <Card>
               <CardContent className="p-6">
                 <h4 className="font-semibold mb-4">Community Testimonials</h4>
-                <p className="text-sm text-gray-600">"Being part of this community has expanded my knowledge and passion for philately!"</p>
+                <p className="text-sm text-gray-600">&quot;Being part of this community has expanded my knowledge and passion for philately!&quot;</p>
                 <p className="mt-2 text-gray-500">- Anjali S.</p>
               </CardContent>
             </Card>

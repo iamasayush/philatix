@@ -150,7 +150,7 @@ export default function StampAuctionsPage() {
                 />
               </div>
               <CardContent className="p-6 md:w-1/2">
-                <h3 className="text-2xl font-bold mb-2">Maharaja's Royal Collection</h3>
+                <h3 className="text-2xl font-bold mb-2">Maharaja&apos;s Royal Collection</h3>
                 <p className="text-gray-600 mb-4">A rare opportunity to own a piece of Indian royalty. This collection features stamps from the personal collection of the Maharaja of Baroda.</p>
                 <div className="space-y-2 mb-4">
                   <div className="flex items-center">

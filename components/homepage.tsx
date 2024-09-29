@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input"
 import { Card, CardContent } from "@/components/ui/card"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
-import { Calendar, Image, Search, Users, Book, Star, Trophy, MessageSquare } from 'lucide-react'
+import { Calendar, Image, Search, Users, Book, Star,/*  Trophy, MessageSquare */ } from 'lucide-react'
 import Footer from './Footer'
 import Navbar2 from './Navbar2'
 import Link from 'next/link'
@@ -31,7 +31,7 @@ export function Homepage() {
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="text-center text-white">
             <h2 className="text-4xl md:text-5xl font-serif font-bold mb-4">Discover the World of Stamps</h2>
-            <p className="text-xl mb-8">Join India's largest philately community</p>
+            <p className="text-xl mb-8">Join India&apos;s largest philately community</p>
             <Link href="/sign-page">
               <Button className="bg-[#E67E22] hover:bg-[#D35400] text-white">Explore Now</Button>
             </Link>
@@ -143,7 +143,7 @@ export function Homepage() {
                   </div>
                 </div>
                 <Link href="/sign-page">
-                  <Button variant="outline" className="mt-4 w-full">Read Priya's Story</Button>
+                  <Button variant="outline" className="mt-4 w-full">Read Priya&apos;s Story</Button>
                 </Link>
               </CardContent>
             </Card>

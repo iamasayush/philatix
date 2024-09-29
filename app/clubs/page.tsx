@@ -57,7 +57,7 @@ export default function Clubs() {
               <div className="md:w-2/3 p-6">
                 <h3 className="text-xl font-bold mb-2">Mumbai Philatelists</h3>
                 <p className="text-gray-600 mb-4">
-                  Join Mumbai's premier stamp collecting community. We organize monthly meetings, exhibitions, and educational workshops for philatelists of all levels.
+                  Join Mumbai&apos;s premier stamp collecting community. We organize monthly meetings, exhibitions, and educational workshops for philatelists of all levels.
                 </p>
                 <div className="flex items-center space-x-4 mb-4">
                   <Badge variant="secondary">
