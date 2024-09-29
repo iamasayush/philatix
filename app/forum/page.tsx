@@ -64,7 +64,7 @@ export default function ForumPageComponent() {
                         <div>
                           <h3 className="font-semibold text-lg">{category.name}</h3>
                           <p className="text-sm text-gray-600">
-                            {category.topics} topics · {category.posts} posts
+                            {category.topics} topics {category.posts} posts
                           </p>
                         </div>
                       </div>

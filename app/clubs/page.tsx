@@ -104,7 +104,7 @@ export default function Clubs() {
           <Card>
             <CardContent className="p-6">
               <p className="mb-4">
-                Can't find a club in your area? Start your own and connect with fellow stamp enthusiasts!
+                Can&apos;t find a club in your area? Start your own and connect with fellow stamp enthusiasts!
               </p>
               <ol className="list-decimal list-inside space-y-2 mb-4">
                 <li>Gather a group of interested collectors</li>

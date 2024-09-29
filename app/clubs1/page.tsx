@@ -51,7 +51,7 @@ export default function Clubs() {
               <div className="md:w-2/3 p-6">
                 <h3 className="text-xl font-bold mb-2">Mumbai Philatelists</h3>
                 <p className="text-gray-600 mb-4">
-                  Join Mumbai's premier stamp collecting community. We organize monthly meetings, exhibitions, and educational workshops for philatelists of all levels.
+                  Join Mumbai&apos;s premier stamp collecting community. We organize monthly meetings, exhibitions, and educational workshops for philatelists of all levels.
                 </p>
                 <div className="flex items-center space-x-4 mb-4">
                   <Badge variant="secondary">
@@ -85,7 +85,7 @@ export default function Clubs() {
               {[
                 { name: "Delhi Stamp Society", location: "Delhi", members: 75, established: 1980 },
                 { name: "Bangalore Philatelic Club", location: "Bangalore", members: 60, established: 1992 },
-                { name: "Kolkata Collectors&apos; Circle", location: "Kolkata", members: 85, established: 1970 },
+                { name: "Kolkata Collector's Circle", location: "Kolkata", members: 85, established: 1970 },
                 { name: "Chennai Stamp Enthusiasts", location: "Chennai", members: 55, established: 1988 },
                 { name: "Hyderabad Philately Group", location: "Hyderabad", members: 45, established: 2000 },
                 { name: "Pune Stamp Collectors", location: "Pune", members: 40, established: 2005 },
@@ -102,7 +102,7 @@ export default function Clubs() {
           <Card>
             <CardContent className="p-6">
               <p className="mb-4">
-                Can't find a club in your area? Start your own and connect with fellow stamp enthusiasts!
+                Can&apos;t find a club in your area? Start your own and connect with fellow stamp enthusiasts!
               </p>
               <ol className="list-decimal list-inside space-y-2 mb-4">
                 <li>Gather a group of interested collectors</li>

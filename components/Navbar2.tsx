@@ -29,7 +29,7 @@ const Navbar: React.FC = () => {
             <Link href="/sign-page">
               <Button variant="outline" className="bg-[#E67E22] hover:bg-[#D35400] text-white">
                 <User className="h-4 w-4" />
-                <span>Sign In &quot;/&quot; Sign Up</span> {/* Escaping the forward slashes */}
+                <span>Sign In / Sign Up</span> {/* Escaping the forward slashes */}
               </Button>
             </Link>
           </div>

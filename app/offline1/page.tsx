@@ -11,6 +11,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import Navbar2 from '@/components/Navbar2'
 import Footer2 from '@/components/Footer2'
 import Link from 'next/link'
+import { toast } from '@/hooks/use-toast'
 
 // Define the type for EventCard props
 interface EventCardProps {
@@ -104,6 +105,16 @@ export default function OfflineEvents() {
                     Register Now
                   </Button>
                 </Link>
+                  <Button className='gap-x-2'
+      onClick={() => {
+        toast({
+          title: "Scheduleded: National Philatelic Exhibition 2024",
+          description: " Friday, February 10, 2024 at 5:57 PM",
+        })
+      }}
+    > 
+     Schedule
+    </Button>
               </div>
             </div>
           </Card>

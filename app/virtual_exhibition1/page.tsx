@@ -10,29 +10,66 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import Navbar2 from '@/components/Navbar2'
 import Footer2 from '@/components/Footer2'
 import Link from 'next/link'
-
+import { toast } from '@/hooks/use-toast'
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 export default function VirtualExhibitionsComponent() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar2/>
+      <Navbar2 />
 
       {/* Main Content */}
       <main className="container mx-auto px-4 py-8">
         <h1 className="text-4xl font-serif font-bold mb-8">Virtual Exhibitions</h1>
 
         {/* Search and Filter */}
-        <div className="mb-8">
+        {/*         <div className="mb-8">
           <div className="flex flex-col md:flex-row gap-4">
             <div className="flex-grow">
               <div className="relative">
                 <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
                 <Input type="text" placeholder="Search exhibitions..." className="pl-10 pr-4 py-2 w-full rounded-full border-2 border-[#BDC3C7] focus:border-[#E67E22] focus:ring-[#E67E22]" />
               </div>
-            </div>
-            <Button className="bg-[#E67E22] hover:bg-[#D35400] text-white">
+              </div>
+       <Button className="bg-[#E67E22] hover:bg-[#D35400] text-white">
               Filter
-            </Button>
+            </Button> 
+                        <Select>
+              <SelectTrigger className="w-[180px]">
+                <SelectValue placeholder="Filter by Type" />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="all">All Events</SelectItem>
+                <SelectItem value="exhibition">Exhibitions</SelectItem>
+                <SelectItem value="auction">Auctions</SelectItem>
+                <SelectItem value="workshop">Workshops</SelectItem>
+                <SelectItem value="meetup">Meetups</SelectItem>
+              </SelectContent>
+            </Select>
+           
+          </div>
+        </div> */}
+        {/* Search and Filter */}
+        <div className="mb-8">
+          <div className="flex flex-col md:flex-row gap-4">
+            <div className="flex-grow">
+              <div className="relative">
+                <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
+                <Input type="text" placeholder="Search events..." className="pl-10 pr-4 py-2 w-full rounded-full border-2 border-[#BDC3C7] focus:border-[#E67E22] focus:ring-[#E67E22]" />
+              </div>
+            </div>
+            <Select>
+              <SelectTrigger className="w-[180px]">
+                <SelectValue placeholder="Filter by Type" />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="offline_events">Offline event</SelectItem>
+                <SelectItem value="virtual_event">Virtual events</SelectItem>
+                <SelectItem value="national_events">National events</SelectItem>
+                <SelectItem value="international_events">International events</SelectItem>
+                <SelectItem value="meetup">Meetups</SelectItem>
+              </SelectContent>
+            </Select>
           </div>
         </div>
 
@@ -68,6 +105,17 @@ export default function VirtualExhibitionsComponent() {
                     Enter Exhibition
                   </Button>
                 </Link>
+
+                <Button className='px-5'
+                  onClick={() => {
+                    toast({
+                      title: "Scheduled: National Philatelic Exhibition 2024",
+                      description: "April 1 - July 31, 2024"
+                    })
+                  }}
+                >
+                  Schedule
+                </Button>
               </div>
             </div>
           </Card>
@@ -95,15 +143,16 @@ export default function VirtualExhibitionsComponent() {
           </TabsContent>
           <TabsContent value="upcoming">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[1, 2, 3].map((i) => (
+              {["State Exibition","National Exbition","International Exibtion" ].map((i) => (
                 <ExhibitionCard
                   key={i}
-                  title={`Upcoming: Wildlife of India ${i}`}
+                  title={`${i}`}
                   date="July 15 - August 31, 2024"
                   curator="Prof. Rajesh Kumar"
                   visitors={0}
                   isUpcoming={true}
                 />
+
               ))}
             </div>
           </TabsContent>
@@ -146,7 +195,7 @@ export default function VirtualExhibitionsComponent() {
       </main>
 
       {/* Footer */}
-      <Footer2/>
+      <Footer2 />
     </div>
   )
 }
@@ -187,11 +236,31 @@ function ExhibitionCard({ title, date, curator, visitors, isUpcoming = false, is
         <Badge variant={isUpcoming ? "secondary" : isPast ? "outline" : "default"}>
           {isUpcoming ? "Upcoming" : isPast ? "Past" : "Current"}
         </Badge>
-        <Link href="/sign-page">
+    
           <Button variant="ghost" size="sm" className="text-[#E67E22] hover:text-[#D35400]">
-            {isUpcoming ? "Remind Me" : isPast ? "View Archive" : "Enter"} <ChevronRight className="w-4 h-4 ml-1" />
+            {isUpcoming ?
+              <Button className='px-5'
+                onClick={() => {
+                  toast({
+                    title: "Scheduled:" +`${title}`,
+                    description: "April 1 - July 31, 2024"
+                  })
+                }}
+              >
+                Remind me
+              </Button>
+             : 
+              isPast ?
+              <Link href="/sign-page">
+              View Archive
+              </Link>
+              :
+              <Link href="#">
+              Enter
+              </Link>
+              } 
           </Button>
-        </Link>
+      
       </CardFooter>
     </Card>
   )
