@@ -1,0 +1,181 @@
+'use client'
+
+import React from 'react'
+import { Button } from "@/components/ui/button"
+import { Input } from "@/components/ui/input"
+import { Card, CardContent } from "@/components/ui/card"
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
+import { Badge } from "@/components/ui/badge"
+import { Calendar, Image, Search, Users, Book, Star, Trophy, MessageSquare } from 'lucide-react'
+import Footer from './Footer'
+import Navbar2 from './Navbar2'
+import Link from 'next/link'
+
+export function Homepage() {
+  return (
+    <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
+      {/* Navigation Bar */}
+      <Navbar2/>
+
+      {/* Hero Section with Background Video */}
+      <section className="relative h-[500px] overflow-hidden">
+        <iframe
+          width="100%"
+          height="100%"
+          src="https://www.youtube.com/embed/Z0JTYchj9DM?autoplay=1&loop=1&playlist=Z0JTYchj9DM"
+          frameBorder="0"
+          allow="autoplay; encrypted-media"
+          allowFullScreen
+        />
+        <div className="absolute inset-0 bg-black bg-opacity-50" />
+        <div className="absolute inset-0 flex items-center justify-center">
+          <div className="text-center text-white">
+            <h2 className="text-4xl md:text-5xl font-serif font-bold mb-4">Discover the World of Stamps</h2>
+            <p className="text-xl mb-8">Join India's largest philately community</p>
+            <Link href="/sign-page">
+              <Button className="bg-[#E67E22] hover:bg-[#D35400] text-white">Explore Now</Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Search Bar */}
+      <section className="py-8 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-2xl mx-auto">
+            <div className="relative">
+              <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
+              <Input type="text" placeholder="Search stamps, exhibitions, clubs..." className="pl-10 pr-4 py-2 w-full rounded-full border-2 border-[#BDC3C7] focus:border-[#E67E22] focus:ring-[#E67E22]" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Sections */}
+      <section className="py-12 bg-[#ECF0F1]">
+        <div className="container mx-auto px-4">
+          <h3 className="text-2xl font-serif font-bold mb-6">Stamp of the Month</h3>
+          <Card className="overflow-hidden">
+            <div className="md:flex">
+              <div className="md:w-1/2">
+                <img src="/mgstamp.jpg?height=300&width=400&text=Stamp of the Month" alt="Stamp of the Month" className="w-full h-full object-cover" />
+              </div>
+              <CardContent className="p-6 md:w-1/2">
+                <h4 className="font-semibold text-xl mb-2">1948 Mahatma Gandhi Memorial Issue</h4>
+                <p className="text-sm text-gray-600 mb-4">This rare stamp was issued to commemorate the memory of Mahatma Gandhi, featuring his portrait and the years of his birth and death.</p>
+                <div className="space-y-2 mb-4">
+                  <Badge>Rare</Badge>
+                  <Badge variant="outline">Historical</Badge>
+                </div>
+                <Link href="/mgstamp">
+                  <Button className="w-full">Learn More About This Stamp</Button>
+                </Link>
+              </CardContent>
+            </div>
+          </Card>
+        </div>
+      </section>
+
+      {/* Upcoming Events */}
+      <section className="py-12 bg-[#ECF0F1]">
+        <div className="container mx-auto px-4">
+          <h3 className="text-2xl font-serif font-bold mb-6">Upcoming Events</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[1, 2, 3].map((i) => (
+              <Card key={i} className="overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                <CardContent className="p-6">
+                  <div className="flex items-start space-x-4">
+                    <Calendar className="h-10 w-10 text-[#E67E22]" />
+                    <div>
+                      <h4 className="font-semibold mb-2">National Philately Exhibition</h4>
+                      <p className="text-sm text-gray-600 mb-2">Join us for the largest stamp exhibition in India.</p>
+                      <div className="flex items-center space-x-2 text-sm text-gray-500">
+                        <Calendar className="h-4 w-4" />
+                        <span>May 15-17, 2024</span>
+                      </div>
+                      <div className="flex items-center space-x-2 text-sm text-gray-500 mt-1">
+                        <Users className="h-4 w-4" />
+                        <span>New Delhi</span>
+                      </div>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Community Highlights */}
+      <section className="py-12 bg-[#ECF0F1]">
+        <div className="container mx-auto px-4">
+          <h3 className="text-2xl font-serif font-bold mb-6">Community Highlights</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <Card>
+              <CardContent className="p-6">
+                <h4 className="font-semibold mb-4">Featured Club</h4>
+                <div className="flex items-center space-x-4">
+                  <Avatar className="h-16 w-16">
+                    <AvatarImage src="/bg1.jpg" alt="Mumbai Philatelists" />
+                    <AvatarFallback>MP</AvatarFallback>
+                  </Avatar>
+                  <div>
+                    <h5 className="font-semibold">Mumbai Philatelists</h5>
+                    <p className="text-sm text-gray-600">A vibrant community of stamp collectors in Mumbai</p>
+                  </div>
+                </div>
+                <Link href="/sign-page">
+                  <Button variant="outline" className="mt-4 w-full">View Club Profile</Button>
+                </Link>
+              </CardContent>
+            </Card>
+            <Card>
+              <CardContent className="p-6">
+                <h4 className="font-semibold mb-4">Student Ambassador Spotlight</h4>
+                <div className="flex items-center space-x-4">
+                  <Avatar className="h-16 w-16">
+                    <AvatarImage src="/placeholder-avatar.jpg" alt="Priya Sharma" />
+                    <AvatarFallback>PS</AvatarFallback>
+                  </Avatar>
+                  <div>
+                    <h5 className="font-semibold">Priya Sharma</h5>
+                    <p className="text-sm text-gray-600">Organizing philately workshops in schools across Bangalore</p>
+                  </div>
+                </div>
+                <Link href="/sign-page">
+                  <Button variant="outline" className="mt-4 w-full">Read Priya's Story</Button>
+                </Link>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12">
+        <div className="container mx-auto px-4">
+          <h3 className="text-2xl font-serif font-bold mb-6">Educational Resources</h3>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              { icon: Book, title: "Beginner's Guide", description: "Start your philately journey with our comprehensive guide." },
+              { icon: Image, title: "Stamp Identification", description: "Learn how to identify rare and valuable stamps." },
+              { icon: Star, title: "Collecting Tips", description: "Expert advice on building and maintaining your collection." }
+            ].map((item, i) => (
+              <Card key={i} className="hover:shadow-lg transition-shadow duration-300">
+                <CardContent className="p-6 flex flex-col items-center">
+                  <item.icon className="h-12 w-12 text-[#E67E22] mb-4" />
+                  <h4 className="font-semibold text-center">{item.title}</h4>
+                  <p className="text-sm text-gray-600 text-center mt-2">{item.description}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <Footer />
+    </div>
+  )
+}
+
+export default Homepage
