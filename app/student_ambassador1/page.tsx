@@ -5,7 +5,6 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { GraduationCap, Globe, Award } from 'lucide-react'
-import Navbar2 from '@/components/Navbar2'
 import Footer2 from '@/components/Footer2'
 import Link from 'next/link'
 import Navbar3 from '@/components/Navbar3'

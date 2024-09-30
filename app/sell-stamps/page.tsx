@@ -20,7 +20,6 @@ import {
 } from "@/components/ui/accordion" */
 import { Upload, BarChart, Camera } from 'lucide-react'
 import Footer from '@/components/Footer'
-import Navbar from '@/components/Navbar'
 import Navbar4 from '@/components/Navbar4'
 
 export default function SellStampsPage() {

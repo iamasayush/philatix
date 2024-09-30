@@ -23,7 +23,6 @@ import {
 } from "@/components/ui/pagination"
 import { Search, ShoppingCart, Heart, Star } from 'lucide-react'
 import Footer from '@/components/Footer'
-import Navbar3 from '@/components/Navbar3'
 import Navbar4 from '@/components/Navbar4'
 
 export default function BuyStampsPage() {

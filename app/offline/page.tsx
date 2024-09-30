@@ -8,7 +8,6 @@ import { Card, CardContent, CardFooter } from "@/components/ui/card"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import Navbar4 from '@/components/Navbar4'
 

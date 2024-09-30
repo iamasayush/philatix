@@ -7,8 +7,6 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
 import { Trophy, Star, Award } from 'lucide-react'
 import Footer from '@/components/Footer'
-import Navbar from '@/components/Navbar'
-import Navbar3 from '@/components/Navbar3'
 import Navbar4 from '@/components/Navbar4'
 
 // Mock data for the leaderboard

@@ -6,9 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import Link from 'next/link'
-import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import Navbar3 from '@/components/Navbar3'
 import Navbar4 from '@/components/Navbar4'
 
 export default function ForumPageComponent() {

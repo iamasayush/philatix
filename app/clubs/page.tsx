@@ -7,9 +7,7 @@ import { Input } from "@/components/ui/input"
 import { Card, CardContent, CardFooter } from "@/components/ui/card"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
-import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import Navbar3 from '@/components/Navbar3'
 import Navbar4 from '@/components/Navbar4'
 
 interface ClubProps {
