@@ -8,7 +8,7 @@ export function Footer() {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
-            <h5 className="font-serif font-bold mb-4">AUCSTAMP</h5>
+            <h5 className="font-serif font-bold mb-4">Philatix</h5>
             <p className="text-sm">Connecting stamp enthusiasts across India</p>
           </div>
           <div>

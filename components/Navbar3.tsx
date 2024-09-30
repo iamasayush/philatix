@@ -18,7 +18,7 @@ const Navbar: React.FC = () => {
         <div className="flex items-center justify-between py-4">
           <div className="flex items-center space-x-8">
             <Link href="/">
-              <h1 className="text-2xl font-serif font-bold text-[#34495E]">AUCSTAMP</h1>
+              <h1 className="text-2xl font-serif font-bold text-[#34495E]">Philatix</h1>
             </Link>
 
             {/* Navigation Links with Dropdowns */}
@@ -66,47 +66,44 @@ const Navbar: React.FC = () => {
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
                   <button className="text-sm font-medium hover:text-[#E67E22] flex items-center">
-                    Authentication
+                    Stamp 
                     <ChevronDown className="w-4 h-4 ml-1" />
                   </button>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent className="w-56">
                   <DropdownMenuItem asChild>
-                    <Link href="/authentication1">Verify Stamps</Link>
+                    <Link href="/authentication1">Authentication</Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/authentication_guidelines">Guidelines</Link>
+                    <Link href="/valuation">Valuation</Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
-
-              <Link href="/clubs1" className="text-sm font-medium hover:text-[#E67E22]">
-                Clubs
-              </Link>
-
-              <Link href="/student_ambassador1" className="text-sm font-medium hover:text-[#E67E22]">
-                Student Ambassadors
-              </Link>
 
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
                   <button className="text-sm font-medium hover:text-[#E67E22] flex items-center">
-                    Forum
+                   Community
                     <ChevronDown className="w-4 h-4 ml-1" />
                   </button>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent className="w-56">
                   <DropdownMenuItem asChild>
-                    <Link href="/forum1">General Discussions</Link>
+                    <Link href="/clubs">Clubs</Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/technical_forum">Technical Forum</Link>
+                    <Link href="/forum1">Forum</Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/student_ambassador1">Student Ambassador</Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
 
-              <Link href="/leaderboard1" className="text-sm font-medium hover:text-[#E67E22]">
-                Leaderboard
+              <Link href="/leaderboard1">
+              <button className="text-sm font-medium hover:text-[#E67E22] flex items-center">
+               Leader Board
+</button>
               </Link>
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>

@@ -9,13 +9,14 @@ import { Badge } from "@/components/ui/badge"
 import { Calendar, Image, Search, Users, Book, Star,/*  Trophy, MessageSquare */ } from 'lucide-react'
 import Footer from './Footer'
 import Link from 'next/link'
-import Navbar3 from './Navbar3'
+import Navbar from './Navbar3'
+
 
 export function Homepage() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar3/>
+      <Navbar/>
 
       {/* Hero Section with Background Video */}
       <section className="relative h-[500px] overflow-hidden">

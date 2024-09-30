@@ -43,7 +43,7 @@ export default function AuthPageComponent() {
                         <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
                         <Input 
                           id="password" 
-                          type={showPassword ? "text" : "password"} 
+                          type={showPassword ? "password" : "text"} 
                           placeholder="Enter your password" 
                           className="pl-10 pr-10" 
                         />
@@ -64,14 +64,16 @@ export default function AuthPageComponent() {
                         </SelectTrigger>
                         <SelectContent>
                           <SelectItem value="student">Cheif Postmartem Circle</SelectItem>
-                          <SelectItem value="teacher">Teacher</SelectItem>
+                          <SelectItem value="Philatalists">Philatelists</SelectItem>
                           <SelectItem value="admin">Philatelic Community/Clubs</SelectItem>
                         </SelectContent>
                       </Select>
                     </div>
+                    <div>
                     <Link href="/mainpage">
-                      <Button className="w-full bg-[#E67E22] hover:bg-[#D35400] text-white">Sign In</Button>
+                      <Button className=" w-full bg-[#E67E22] hover:bg-[#D35400] text-white">Sign In</Button>
                     </Link>
+                    </div>
                   </form>
                   <p className="text-center text-sm text-gray-600 mt-4">
                     Forgot your password? <a href="#" className="text-[#E67E22] hover:underline">Reset it here</a>
@@ -99,7 +101,7 @@ export default function AuthPageComponent() {
                         <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
                         <Input 
                           id="signup-password" 
-                          type={showPassword ? "text" : "password"} 
+                          type={showPassword ? "password" : "text"} 
                           placeholder="Create a password" 
                           className="pl-10 pr-10" 
                         />
@@ -119,15 +121,17 @@ export default function AuthPageComponent() {
                           <SelectValue placeholder="Select your role" />
                         </SelectTrigger>
                         <SelectContent>
-                          <SelectItem value="student">Student</SelectItem>
-                          <SelectItem value="teacher">Teacher</SelectItem>
-                          <SelectItem value="admin">Admin</SelectItem>
+                          <SelectItem value="student">Cheif Postmartem Circle</SelectItem>
+                          <SelectItem value="Philatalists">Philatelists</SelectItem>
+                          <SelectItem value="admin">Philatelic Community/Clubs</SelectItem>
                         </SelectContent>
                       </Select>
                     </div>
+                    <div>
                     <Link href="/mainpage">
                       <Button className="w-full bg-[#E67E22] hover:bg-[#D35400] text-white">Sign Up</Button>
                     </Link>
+                    </div>
                   </form>
                 </TabsContent>
               </Tabs>

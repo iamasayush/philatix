@@ -12,7 +12,7 @@ const Navbar: React.FC = () => {
         <div className="flex items-center justify-between py-4">
           <div className="flex items-center space-x-8">
             <Link href="/">
-              <h1 className="text-2xl font-serif font-bold text-[#34495E]">AUCSTAMP</h1>
+              <h1 className="text-2xl font-serif font-bold text-[#34495E]">Philatix</h1>
             </Link>
 
             <div className="hidden md:flex space-x-7">

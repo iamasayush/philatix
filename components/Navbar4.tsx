@@ -19,7 +19,7 @@ const Navbar: React.FC = () => {
         <div className="flex items-center justify-between py-4">
           <div className="flex items-center space-x-8">
             <Link href="/mainpage">
-              <h1 className="text-2xl font-serif font-bold text-[#34495E]">AUCSTAMP</h1>
+              <h1 className="text-2xl font-serif font-bold text-[#34495E]">Philatix</h1>
             </Link>
 
             {/* Navigation Links with Dropdowns */}
@@ -33,7 +33,7 @@ const Navbar: React.FC = () => {
                 </DropdownMenuTrigger>
                 <DropdownMenuContent className="w-56">
                   <DropdownMenuItem asChild>
-                    <Link href="/virtual_exhibition">Current Exhibitions</Link>
+                    <Link href="/virtual_exhibition1">Current Exhibitions</Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
                     <Link href="/upcoming_exhibitions">Upcoming Exhibitions</Link>
@@ -53,7 +53,7 @@ const Navbar: React.FC = () => {
                 </DropdownMenuTrigger>
                 <DropdownMenuContent className="w-56">
                   <DropdownMenuItem asChild>
-                    <Link href="/offline">Workshops</Link>
+                    <Link href="/offline1">Workshops</Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
                     <Link href="/offline_conferences">Conferences</Link>
@@ -67,50 +67,44 @@ const Navbar: React.FC = () => {
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
                   <button className="text-sm font-medium hover:text-[#E67E22] flex items-center">
-                    Authentication
+                    Stamp 
                     <ChevronDown className="w-4 h-4 ml-1" />
                   </button>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent className="w-56">
                   <DropdownMenuItem asChild>
-                    <Link href="/authentication">Verify Stamps</Link>
+                    <Link href="/authentication1">Authentication</Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/authentication_guidelines">Guidelines</Link>
+                    <Link href="/valuation">Valuation</Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
-
-              <Link href="/clubs" className="text-sm font-medium hover:text-[#E67E22]">
-                Clubs
-              </Link>
-
-              <Link href="/student_ambassador" className="text-sm font-medium hover:text-[#E67E22]">
-                Student Ambassadors
-              </Link>
 
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
                   <button className="text-sm font-medium hover:text-[#E67E22] flex items-center">
-                    Forum
+                   Community
                     <ChevronDown className="w-4 h-4 ml-1" />
                   </button>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent className="w-56">
                   <DropdownMenuItem asChild>
-                    <Link href="/forum">General Discussions</Link>
+                    <Link href="/clubs">Clubs</Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/technical_forum">Technical Forum</Link>
+                    <Link href="/forum1">Forum</Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/student_ambassador1">Student Ambassador</Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
 
-              <Link href="/leaderboard" className="text-sm font-medium hover:text-[#E67E22]">
-                Leaderboard
-              </Link>
-              <Link href="/trade" className="text-sm font-medium hover:text-[#E67E22]">
-                Trade
+              <Link href="/leaderboard1">
+              <button className="text-sm font-medium hover:text-[#E67E22] flex items-center">
+               Leader Board
+</button>
               </Link>
 
               <DropdownMenu>
@@ -193,6 +187,11 @@ const Navbar: React.FC = () => {
                   </DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
+              <Link href="/dashboard">
+              <button className="text-sm font-medium hover:text-[#E67E22] flex items-center">
+                Dashboard
+              </button>
+              </Link>
             </div>
           </div>
 
@@ -213,8 +212,9 @@ const Navbar: React.FC = () => {
                   </div>
                   <div className="grid gap-2">
                     <div className="flex items-center space-x-2">
-                      <div className="w-2 h-2 bg-blue-500 rounded-full" />
-                      <p className="text-sm">New virtual exhibition starting tomorrow!</p>
+                      <div className="w-2 h-2 bg-red-800 rounded-full" />
+                      
+                      <p className="text-sm">Cancellation relase date today</p>
                     </div>
                     <div className="flex items-center space-x-2">
                       <div className="w-2 h-2 bg-blue-500 rounded-full" />
