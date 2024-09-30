@@ -7,7 +7,6 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
 import { Trophy, Star, Award } from 'lucide-react'
 import Link from 'next/link'
-import Navbar2 from '@/components/Navbar2'
 import Footer2 from '@/components/Footer2'
 import Navbar3 from '@/components/Navbar3'
 
