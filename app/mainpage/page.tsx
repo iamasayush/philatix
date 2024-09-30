@@ -11,6 +11,7 @@ import { Calendar, File, Search, Upload, Users } from 'lucide-react'
 import Footer from '@/components/Footer'
 import Link from 'next/link'
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover'
+import Navbar from '@/components/Navbar3'
 
 
 export default function Homepage() {
