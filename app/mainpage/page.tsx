@@ -7,21 +7,22 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
 
-import { Calendar, Search, Upload, Users } from 'lucide-react'
+import { Calendar, File, Search, Upload, Users } from 'lucide-react'
 import Footer from '@/components/Footer'
 import Navbar from '@/components/Navbar'
 import Link from 'next/link'
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover'
 
 
 export default function Homepage() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar/>
+      <Navbar />
 
       {/* Hero Section with Background Video */}
       <section className="relative h-[500px] overflow-hidden">
-      <iframe
+        <iframe
           width="100%"
           height="100%"
           src="https://www.youtube.com/embed/Z0JTYchj9DM?autoplay=1&loop=1&playlist=Z0JTYchj9DM"
@@ -51,8 +52,131 @@ export default function Homepage() {
         </div>
       </section>
 
+
+      {/* Know your Stamp */}
+      <section className="py-8 bg-[#ECF0F1]">
+        <div className="container mx-auto px-4">
+          <h3 className="text-2xl font-serif font-bold mb-6">
+            Know your Stamp
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <Card>
+              <CardContent className="p-6">
+                <h4 className="font-semibold mb-4">Valuation</h4>
+                <div className="flex items-center space-x-4">
+                  <div>
+                    <Popover>
+                      <PopoverTrigger asChild>
+                      <div className="relative group inline-block rounded-lg animate-shadow-animation">
+          <Button className="flex items-center gap-2 bg-white text-black rounded-lg transition-all duration-200 group-hover:bg-opacity-90  hover:bg-gray-100 hover:text-[#E67E22]">
+            <File name="user-plus" className="h-5 w-5" />
+            Start File valuation 
+          </Button>
+          <style jsx>{`
+            @keyframes shadow-animation {
+              0% {
+                box-shadow: 0 4px 15px 0 rgba(255, 105, 180, 0.5); /* Pink */
+              }
+              25% {
+                box-shadow: 0 4px 15px 0 rgba(147, 112, 219, 0.5); /* Purple */
+              }
+              50% {
+                box-shadow: 0 4px 15px 0 rgba(255, 215, 0, 0.5); /* Yellow */
+              }
+              75% {
+                box-shadow: 0 4px 15px 0 rgba(0, 191, 255, 0.5); /* Light Blue */
+              }
+              100% {
+                box-shadow: 0 4px 15px 0 rgba(255, 105, 180, 0.5); /* Pink */
+              }
+            }
+            .animate-shadow-animation {
+              animation: shadow-animation 4s ease-in-out infinite;
+            }
+          `}</style>
+        </div>
+                      </PopoverTrigger>
+                      <PopoverContent>
+                        <div className="p-4">
+                          <h3 className="font-semibold">Upgrade to Pro</h3>
+                          <p className="text-sm mt-1">
+                            Additional resources. Security and collaboration features.
+                          </p>
+                          <Button variant="link" className="flex items-center gap-2 bg-white text-black hover:bg-gray-100 hover:text-[#E67E22] shadow-md">
+                            Learn More
+                          </Button>
+                        </div>
+                      </PopoverContent>
+                    </Popover>
+
+                    {/*      {/* <h5 className="font-bold"></h5> }
+                    <p className="text-sm text-gray-600"></p>
+                    <Link href="/mumbai-club">
+                    <Button variant="outline" className="mt-2 ">One click Valuation</Button>
+                    </Link> */}
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+            <Card>
+              <CardContent className="p-6">
+                <h4 className="font-semibold mb-4">Authentication</h4>
+                <Popover>
+                  <PopoverTrigger asChild>
+                  <div className="relative group inline-block rounded-lg animate-shadow-animation">
+          <Button className="flex items-center gap-2 bg-white text-black rounded-lg transition-all duration-200 group-hover:bg-opacity-90  hover:bg-gray-100 hover:text-[#E67E22]">
+            <File name="user-plus" className="h-5 w-5" />
+            Start File valuation 
+          </Button>
+          <style jsx>{`
+            @keyframes shadow-animation {
+              0% {
+                box-shadow: 0 4px 15px 0 rgba(255, 105, 180, 0.5); /* Pink */
+              }
+              25% {
+                box-shadow: 0 4px 15px 0 rgba(147, 112, 219, 0.5); /* Purple */
+              }
+              50% {
+                box-shadow: 0 4px 15px 0 rgba(255, 215, 0, 0.5); /* Yellow */
+              }
+              75% {
+                box-shadow: 0 4px 15px 0 rgba(0, 191, 255, 0.5); /* Light Blue */
+              }
+              100% {
+                box-shadow: 0 4px 15px 0 rgba(255, 105, 180, 0.5); /* Pink */
+              }
+            }
+            .animate-shadow-animation {
+              animation: shadow-animation 4s ease-in-out infinite;
+            }
+          `}</style>
+        </div>
+                  </PopoverTrigger>
+                  <PopoverContent>
+                    <div className="p-4">
+                      <h3 className="font-semibold">Upgrade to Pro</h3>
+                      <p className="text-sm mt-1">
+                        Additional resources. Security and collaboration features.
+                      </p>
+                      <Button variant="link" className="flex items-center gap-2 bg-white text-black hover:bg-gray-100 hover:text-[#E67E22] shadow-md">
+                        Learn More
+                      </Button>
+                    </div>
+                  </PopoverContent>
+                </Popover>
+
+       {/*          <p className="text-sm text-gray-600">&quot;Being part of this community has expanded my knowledge and passion for philately!&quot;</p>
+                <p className="mt-2 text-gray-500">- Anjali S.</p> */}
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+
       {/* New Section: Stamp of the Month */}
       <section className="py-12 bg-[#ECF0F1]">
+
         <div className="container mx-auto px-4">
           <h3 className="text-2xl font-serif font-bold mb-6">Stamp of the Month</h3>
           <Card className="overflow-hidden">
@@ -68,7 +192,7 @@ export default function Homepage() {
                   <Badge variant="outline">Historical</Badge>
                 </div>
                 <Link href="/mgstamp1">
-                <Button className="w-full">Learn More About This Stamp</Button>
+                  <Button className="w-full">Learn More About This Stamp</Button>
                 </Link>
               </CardContent>
             </div>
@@ -135,9 +259,9 @@ export default function Homepage() {
                 <h4 className="text-xl font-semibold mb-4">Verify Your Stamps</h4>
                 <p className="text-gray-600 mb-4">Get expert authentication for your valuable stamps. Upload clear images and receive professional certification.</p>
                 <Link href="/authentication">
-                <Button className="bg-[#E67E22] hover:bg-[#D35400] text-white">
-                  <Upload className="mr-2 h-4 w-4" /> Upload for Authentication
-                </Button>
+                  <Button className="bg-[#E67E22] hover:bg-[#D35400] text-white">
+                    <Upload className="mr-2 h-4 w-4" /> Upload for Authentication
+                  </Button>
                 </Link>
               </div>
               <img src="/placeholder.svg?height=200&width=300&text=Authentication" alt="Authentication Process" className="w-full md:w-1/3 h-auto rounded-lg shadow-md" />
@@ -163,7 +287,7 @@ export default function Homepage() {
                     <h5 className="font-bold">Mumbai Philatelists</h5>
                     <p className="text-sm text-gray-600">A vibrant community of stamp collectors in Mumbai.</p>
                     <Link href="/mumbai-club">
-                    <Button variant="outline" className="mt-2">Join Club</Button>
+                      <Button variant="outline" className="mt-2">Join Club</Button>
                     </Link>
                   </div>
                 </div>
