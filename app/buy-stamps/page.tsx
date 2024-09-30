@@ -23,12 +23,13 @@ import {
 } from "@/components/ui/pagination"
 import { Search, ShoppingCart, Heart, Star } from 'lucide-react'
 import Footer from '@/components/Footer'
-import Navbar from '@/components/Navbar'
+import Navbar3 from '@/components/Navbar3'
+import Navbar4 from '@/components/Navbar4'
 
 export default function BuyStampsPage() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
-      <Navbar />
+      <Navbar4 />
 
       {/* Hero Section */}
       <section className="bg-[#34495E] text-white py-12">

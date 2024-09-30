@@ -2,6 +2,7 @@
 
 import Footer from "@/components/Footer"
 import Navbar from "@/components/Navbar"
+import Navbar4 from "@/components/Navbar4"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
@@ -12,7 +13,7 @@ export default function ProfilePageComponent() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar />
+      <Navbar4 />
       <div className="container mx-auto px-4 py-8">
         <h1 className="text-3xl font-bold mb-8 text-[#34495E]">My Profile</h1>
         <div className="grid gap-6 md:grid-cols-[1fr_3fr]">

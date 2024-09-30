@@ -7,15 +7,14 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
-import Link from 'next/link'
-import Navbar2 from '@/components/Navbar2'
-import Footer2 from '@/components/Footer2'
+import Footer from '@/components/Footer'
+import Navbar3 from '@/components/Navbar3'
 
 export default function StampAuthentication() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar2/>
+      <Navbar3/>
 
       {/* Authentication Header */}
       <header className="bg-[#34495E] text-white py-12">
@@ -66,10 +65,8 @@ export default function StampAuthentication() {
                       </label>
                     </div>
                   </div>
-                  <Link href="/sign-page">
                   <Button type="submit" className="w-full bg-[#E67E22] hover:bg-[#D35400] text-white">Submit for Authentication</Button>
-                  </Link>
-                  </form>
+                </form>
               </CardContent>
             </Card>
           </div>
@@ -151,7 +148,7 @@ export default function StampAuthentication() {
       </main>
 
       {/* Footer */}
-      <Footer2/>
+      <Footer/>
     </div>
   )
 }

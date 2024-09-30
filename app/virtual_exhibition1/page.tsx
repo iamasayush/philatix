@@ -7,16 +7,18 @@ import { Input } from "@/components/ui/input"
 import { Card, CardContent, CardFooter } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-import Navbar2 from '@/components/Navbar2'
 import Footer2 from '@/components/Footer2'
 import Link from 'next/link'
 import { toast } from '@/hooks/use-toast'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+import Navbar3 from '@/components/Navbar3'
+
+
 export default function VirtualExhibitionsComponent() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar2 />
+      <Navbar3/>
 
       {/* Main Content */}
       <main className="container mx-auto px-4 py-8">
@@ -80,7 +82,7 @@ export default function VirtualExhibitionsComponent() {
             <div className="md:flex">
               <div className="md:w-1/2">
                 <img
-                  src="/placeholder.svg?height=300&width=400&text=Featured+Exhibition"
+                  src="/featured_exhibition.png?height=300&width=400&text=Featured+Exhibition"
                   alt="Featured Exhibition"
                   className="w-full h-64 md:h-full object-cover"
                 />
@@ -137,6 +139,7 @@ export default function VirtualExhibitionsComponent() {
                   date="May 1 - June 30, 2024"
                   curator="Dr. Amita Sharma"
                   visitors={1500 + i * 100}
+                  
                 />
               ))}
             </div>
@@ -214,7 +217,7 @@ function ExhibitionCard({ title, date, curator, visitors, isUpcoming = false, is
   return (
     <Card className="overflow-hidden hover:shadow-lg transition-shadow duration-300">
       <img
-        src={`/placeholder.svg?height=200&width=300&text=${encodeURIComponent(title)}`}
+        src={`/Indian Classical Art on Stamps.jpeg?height=200&width=300&text=${encodeURIComponent(title)}`}
         alt={title}
         className="w-full h-48 object-cover"
       />

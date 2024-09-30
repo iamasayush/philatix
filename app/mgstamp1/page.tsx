@@ -4,13 +4,13 @@ import React from 'react'
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import Navbar from '@/components/Navbar'
 import Footer2 from '@/components/Footer2'
+import Navbar3 from '@/components/Navbar3'
 
 export default function StampOfTheMonthComponent() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
-      <Navbar />
+      <Navbar3 />
 
       <main className="container mx-auto px-4 py-12">
         <h1 className="text-4xl font-serif font-bold mb-8 text-center">Stamp of the Month</h1>

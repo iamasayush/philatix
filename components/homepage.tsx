@@ -8,21 +8,21 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
 import { Calendar, Image, Search, Users, Book, Star,/*  Trophy, MessageSquare */ } from 'lucide-react'
 import Footer from './Footer'
-import Navbar2 from './Navbar2'
 import Link from 'next/link'
+import Navbar3 from './Navbar3'
 
 export function Homepage() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar2/>
+      <Navbar3/>
 
       {/* Hero Section with Background Video */}
       <section className="relative h-[500px] overflow-hidden">
         <iframe
           width="100%"
           height="100%"
-          src="https://www.youtube.com/embed/Z0JTYchj9DM?autoplay=1&loop=1&playlist=Z0JTYchj9DM"
+          src="https://www.youtube.com/embed/Z0JTYchj9DM?autoplay=1&loop=1&playlist=Z0JTYchj9DMsamayran"
           frameBorder="0"
           allow="autoplay; encrypted-media"
           allowFullScreen
@@ -116,7 +116,7 @@ export function Homepage() {
                 <h4 className="font-semibold mb-4">Featured Club</h4>
                 <div className="flex items-center space-x-4">
                   <Avatar className="h-16 w-16">
-                    <AvatarImage src="/bg1.jpg" alt="Mumbai Philatelists" />
+                    <AvatarImage src="/mumbai_philatelists.jpeg" alt="Mumbai Philatelists" />
                     <AvatarFallback>MP</AvatarFallback>
                   </Avatar>
                   <div>
@@ -134,7 +134,7 @@ export function Homepage() {
                 <h4 className="font-semibold mb-4">Student Ambassador Spotlight</h4>
                 <div className="flex items-center space-x-4">
                   <Avatar className="h-16 w-16">
-                    <AvatarImage src="/placeholder-avatar.jpg" alt="Priya Sharma" />
+                    <AvatarImage src="/priya.jpeg" alt="Priya Sharma" />
                     <AvatarFallback>PS</AvatarFallback>
                   </Avatar>
                   <div>

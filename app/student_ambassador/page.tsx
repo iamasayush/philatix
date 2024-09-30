@@ -7,12 +7,13 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { GraduationCap, Globe, Award } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import Navbar4 from '@/components/Navbar4'
 
 export default function StudentAmbassadors() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar />
+      <Navbar4/>
 
       {/* Hero Section */}
       <section className="relative h-[500px] overflow-hidden">

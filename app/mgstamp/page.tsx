@@ -6,11 +6,12 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import Footer from '@/components/Footer'
 import Navbar2 from '@/components/Navbar2'
+import Navbar4 from '@/components/Navbar4'
 
 export default function StampOfTheMonthComponent() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
-      <Navbar2 />
+      <Navbar4/>
 
       <main className="container mx-auto px-4 py-12">
         <h1 className="text-4xl font-serif font-bold mb-8 text-center">Stamp of the Month</h1>

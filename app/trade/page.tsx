@@ -9,13 +9,14 @@ import { Search, DollarSign, ShoppingCart, Gavel } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import { Badge } from '@/components/ui/badge'
+import Navbar4 from '@/components/Navbar4'
 
 export default function TradingPage() {
 
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar />
+      <Navbar4 />
 
       {/* Search Bar */}
       <section className="py-8 bg-white">

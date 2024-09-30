@@ -21,11 +21,12 @@ import {
 import { Upload, BarChart, Camera } from 'lucide-react'
 import Footer from '@/components/Footer'
 import Navbar from '@/components/Navbar'
+import Navbar4 from '@/components/Navbar4'
 
 export default function SellStampsPage() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
-      <Navbar />
+      <Navbar4 />
 
       {/* Hero Section */}
       <section className="bg-[#27AE60] text-white py-12">

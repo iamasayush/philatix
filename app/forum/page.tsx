@@ -8,6 +8,8 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import Link from 'next/link'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import Navbar3 from '@/components/Navbar3'
+import Navbar4 from '@/components/Navbar4'
 
 export default function ForumPageComponent() {
   const forumCategories = [
@@ -32,7 +34,7 @@ export default function ForumPageComponent() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar/>
+      <Navbar4/>
 
       {/* Forum Header */}
       <header className="bg-[#34495E] text-white py-12">

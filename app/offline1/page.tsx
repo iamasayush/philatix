@@ -8,10 +8,10 @@ import { Card, CardContent, CardFooter } from "@/components/ui/card"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import Navbar2 from '@/components/Navbar2'
 import Footer2 from '@/components/Footer2'
 import Link from 'next/link'
 import { toast } from '@/hooks/use-toast'
+import Navbar3 from '@/components/Navbar3'
 
 // Define the type for EventCard props
 interface EventCardProps {
@@ -26,7 +26,7 @@ export default function OfflineEvents() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar2/>
+      <Navbar3/>
 
       {/* Main Content */}
       <main className="container mx-auto px-4 py-8">
@@ -76,7 +76,7 @@ export default function OfflineEvents() {
             <div className="md:flex">
               <div className="md:w-1/3">
                 <img
-                  src="/placeholder.svg?height=300&width=400&text=National+Philatelic+Exhibition"
+                  src="/national_philatic_exhibition.jpeg?height=300&width=400&text=National+Philatelic+Exhibition"
                   alt="National Philatelic Exhibition"
                   className="w-full h-64 md:h-full object-cover"
                 />

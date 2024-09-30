@@ -10,12 +10,13 @@ import { Badge } from "@/components/ui/badge"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import Navbar4 from '@/components/Navbar4'
 
 export default function OfflineEvents() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar/>
+      <Navbar4/>
 
       {/* Main Content */}
       <main className="container mx-auto px-4 py-8">

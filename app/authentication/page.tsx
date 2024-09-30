@@ -7,14 +7,14 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
-import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import Navbar4 from '@/components/Navbar4'
 
 export default function StampAuthentication() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar/>
+      <Navbar4/>
 
       {/* Authentication Header */}
       <header className="bg-[#34495E] text-white py-12">

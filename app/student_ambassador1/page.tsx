@@ -8,17 +8,18 @@ import { GraduationCap, Globe, Award } from 'lucide-react'
 import Navbar2 from '@/components/Navbar2'
 import Footer2 from '@/components/Footer2'
 import Link from 'next/link'
+import Navbar3 from '@/components/Navbar3'
 
 export default function StudentAmbassadors() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar2 />
+      <Navbar3 />
 
       {/* Hero Section */}
       <section className="relative h-[500px] overflow-hidden">
         <img
-          src="/placeholder.svg?height=500&width=1000&text=Student Ambassadors"
+          src="/ambassadors.jpeg?height=500&width=1000&text=Student Ambassadors"
           alt="Student Ambassadors"
           className="w-full h-full object-cover"
         />
@@ -65,14 +66,14 @@ export default function StudentAmbassadors() {
           <h3 className="text-2xl font-serif font-bold mb-6">Ambassador Spotlight</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { name: "Priya Sharma", university: "Delhi University", achievement: "Organized largest campus stamp exhibition" },
-              { name: "Rahul Patel", university: "IIT Bombay", achievement: "Launched digital philately club" },
-              { name: "Ananya Reddy", university: "University of Hyderabad", achievement: "Conducted philately workshops in 10 schools" }
+              { name: "Priya Sharma", university: "Delhi University", achievement: "Organized largest campus stamp exhibition", image:"/priya.jpeg" },
+              { name: "Rahul Patel", university: "IIT Bombay", achievement: "Launched digital philately club", image:"/rahul.jpeg" },
+              { name: "Ananya Reddy", university: "University of Hyderabad", achievement: "Conducted philately workshops in 10 schools", image:"/ananya.jpeg"}
             ].map((ambassador, i) => (
               <Card key={i} className="overflow-hidden hover:shadow-lg transition-shadow duration-300">
                 <CardContent className="p-6">
                   <Avatar className="h-24 w-24 mx-auto mb-4">
-                    <AvatarImage src={`/placeholder.svg?height=96&width=96&text=${ambassador.name.charAt(0)}`} alt={ambassador.name} />
+                    <AvatarImage src={ambassador.image} alt={ambassador.name} />
                     <AvatarFallback>{ambassador.name.charAt(0)}</AvatarFallback>
                   </Avatar>
                   <h4 className="font-semibold text-center mb-2">{ambassador.name}</h4>

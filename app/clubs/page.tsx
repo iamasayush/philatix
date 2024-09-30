@@ -9,6 +9,8 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import Navbar3 from '@/components/Navbar3'
+import Navbar4 from '@/components/Navbar4'
 
 interface ClubProps {
   name: string;
@@ -21,7 +23,7 @@ export default function Clubs() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar/>
+      <Navbar4/>
 
       {/* Main Content */}
       <main className="container mx-auto px-4 py-8">

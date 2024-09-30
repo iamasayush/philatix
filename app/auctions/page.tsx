@@ -21,12 +21,12 @@ import {
 } from "@/components/ui/tabs"
 import { Search, Gavel, Clock, Calendar, DollarSign, CreditCard, UserPlus, Bell } from 'lucide-react'
 import Footer from '@/components/Footer'
-import Navbar from '@/components/Navbar'
+import Navbar4 from '@/components/Navbar4'
 
 export default function StampAuctionsPage() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
-      <Navbar />
+      <Navbar4 />
 
       {/* Hero Section */}
       <section className="bg-[#3498DB] text-white py-12">

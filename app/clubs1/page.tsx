@@ -7,15 +7,21 @@ import { Input } from "@/components/ui/input"
 import { Card, CardContent, CardFooter } from "@/components/ui/card"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
-import Navbar2 from '@/components/Navbar2'
-import Footer2 from '@/components/Footer2'
-import Link from 'next/link'
+import Footer from '@/components/Footer'
+import Navbar3 from '@/components/Navbar3'
+
+interface ClubProps {
+  name: string;
+  location: string;
+  members: number;
+  established: number;
+}
 
 export default function Clubs() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-     <Navbar2/>
+      <Navbar3/>
 
       {/* Main Content */}
       <main className="container mx-auto px-4 py-8">
@@ -67,11 +73,9 @@ export default function Clubs() {
                     Mumbai
                   </Badge>
                 </div>
-                <Link href="/sign-page">
-                  <Button className="bg-[#E67E22] hover:bg-[#D35400] text-white">
-                    View Club Profile
-                  </Button>
-                </Link>
+                <Button className="bg-[#E67E22] hover:bg-[#D35400] text-white">
+                  View Club Profile
+                </Button>
               </div>
             </div>
           </Card>
@@ -80,20 +84,18 @@ export default function Clubs() {
         {/* Club Listings */}
         <section className="mb-12">
           <h2 className="text-2xl font-serif font-bold mb-4">Explore Clubs</h2>
-          <Link href="/sign-page">
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
-                { name: "Delhi Stamp Society", location: "Delhi", members: 75, established: 1980 },
-                { name: "Bangalore Philatelic Club", location: "Bangalore", members: 60, established: 1992 },
-                { name: "Kolkata Collector's Circle", location: "Kolkata", members: 85, established: 1970 },
-                { name: "Chennai Stamp Enthusiasts", location: "Chennai", members: 55, established: 1988 },
-                { name: "Hyderabad Philately Group", location: "Hyderabad", members: 45, established: 2000 },
-                { name: "Pune Stamp Collectors", location: "Pune", members: 40, established: 2005 },
-              ].map((club, index) => (
-                <ClubCard key={index} {...club} />
-              ))}
-            </div>
-          </Link>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              { name: "Delhi Stamp Society", location: "Delhi", members: 75, established: 1980 },
+              { name: "Bangalore Philatelic Club", location: "Bangalore", members: 60, established: 1992 },
+              { name: "Kolkata Collectors&apos; Circle", location: "Kolkata", members: 85, established: 1970 },
+              { name: "Chennai Stamp Enthusiasts", location: "Chennai", members: 55, established: 1988 },
+              { name: "Hyderabad Philately Group", location: "Hyderabad", members: 45, established: 2000 },
+              { name: "Pune Stamp Collectors", location: "Pune", members: 40, established: 2005 },
+            ].map((club, index) => (
+              <ClubCard key={index} {...club} />
+            ))}
+          </div>
         </section>
 
         {/* Start a Club */}
@@ -119,19 +121,12 @@ export default function Clubs() {
       </main>
 
       {/* Footer */}
-      <Footer2/>
+      <Footer/>
     </div>
   )
 }
 
-interface ClubCardProps {
-  name: string;
-  location: string;
-  members: number;
-  established: number;
-}
-
-function ClubCard({ name, location, members, established }: ClubCardProps) {
+function ClubCard({ name, location, members, established }: ClubProps) {
   return (
     <Card className="overflow-hidden hover:shadow-lg transition-shadow duration-300">
       <CardContent className="p-4">

@@ -6,20 +6,19 @@ import { Input } from "@/components/ui/input"
 import { Card, CardContent } from "@/components/ui/card"
 import { Label } from "@/components/ui/label"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { Mail, Lock, User, Eye, EyeOff } from 'lucide-react'
 import Link from 'next/link'
 
-
-export default function AuthPage() {
+export default function AuthPageComponent() {
   const [showPassword, setShowPassword] = useState(false)
+  const [userRole, setUserRole] = useState("")
 
   const togglePasswordVisibility = () => setShowPassword(!showPassword)
 
   return (
     <div className="min-h-screen bg-cover bg-center text-[#2C3E50]" style={{ backgroundImage: "url('/bg1.jpg')" }}>
-      
       <div className="container mx-auto px-4 py-12">
-        
         <div className="flex flex-col md:flex-row gap-8 items-center justify-center">
           <Card className="w-full md:w-1/2 max-w-md">
             <CardContent className="p-6">
@@ -56,6 +55,19 @@ export default function AuthPage() {
                           {showPassword ? <EyeOff className="h-5 w-5 text-gray-400" /> : <Eye className="h-5 w-5 text-gray-400" />}
                         </button>
                       </div>
+                    </div>
+                    <div className="space-y-2">
+                      <Label htmlFor="signin-role">User Role</Label>
+                      <Select onValueChange={setUserRole} value={userRole}>
+                        <SelectTrigger id="signin-role">
+                          <SelectValue placeholder="Select your role" />
+                        </SelectTrigger>
+                        <SelectContent>
+                          <SelectItem value="student">Cheif Postmartem Circle</SelectItem>
+                          <SelectItem value="teacher">Teacher</SelectItem>
+                          <SelectItem value="admin">Philatelic Community/Clubs</SelectItem>
+                        </SelectContent>
+                      </Select>
                     </div>
                     <Link href="/mainpage">
                       <Button className="w-full bg-[#E67E22] hover:bg-[#D35400] text-white">Sign In</Button>
@@ -100,7 +112,20 @@ export default function AuthPage() {
                         </button>
                       </div>
                     </div>
-                    <Link href = "/mainpage">
+                    <div className="space-y-2">
+                      <Label htmlFor="signup-role">User Role</Label>
+                      <Select onValueChange={setUserRole} value={userRole}>
+                        <SelectTrigger id="signup-role">
+                          <SelectValue placeholder="Select your role" />
+                        </SelectTrigger>
+                        <SelectContent>
+                          <SelectItem value="student">Student</SelectItem>
+                          <SelectItem value="teacher">Teacher</SelectItem>
+                          <SelectItem value="admin">Admin</SelectItem>
+                        </SelectContent>
+                      </Select>
+                    </div>
+                    <Link href="/mainpage">
                       <Button className="w-full bg-[#E67E22] hover:bg-[#D35400] text-white">Sign Up</Button>
                     </Link>
                   </form>

@@ -9,20 +9,21 @@ import { Trophy, Star, Award } from 'lucide-react'
 import Link from 'next/link'
 import Navbar2 from '@/components/Navbar2'
 import Footer2 from '@/components/Footer2'
+import Navbar3 from '@/components/Navbar3'
 
 // Mock data for the leaderboard
 const leaderboardData = [
-  { id: 1, name: "Rajesh Kumar", points: 15000, rareStamps: 23, avatar: "/placeholder.svg?height=80&width=80&text=RK" },
-  { id: 2, name: "Priya Sharma", points: 14500, rareStamps: 21, avatar: "/placeholder.svg?height=80&width=80&text=PS" },
-  { id: 3, name: "Amit Patel", points: 13800, rareStamps: 19, avatar: "/placeholder.svg?height=80&width=80&text=AP" },
-  { id: 4, name: "Sneha Gupta", points: 13200, rareStamps: 18, avatar: "/placeholder.svg?height=80&width=80&text=SG" },
-  { id: 5, name: "Vikram Singh", points: 12900, rareStamps: 17, avatar: "/placeholder.svg?height=80&width=80&text=VS" },
+  { id: 1, name: "Rajesh Kumar", points: 15000, rareStamps: 23, avatar: "/rajesh.jpeg?height=80&width=80&text=RK" },
+  { id: 2, name: "Priya Sharma", points: 14500, rareStamps: 21, avatar: "/priya.jpeg?height=80&width=80&text=PS" },
+  { id: 3, name: "Amit Patel", points: 13800, rareStamps: 19, avatar: "/amit.jpeg?height=80&width=80&text=AP" },
+  { id: 4, name: "Sneha Gupta", points: 13200, rareStamps: 18, avatar: "/sneha.jpeg?height=80&width=80&text=SG" },
+  { id: 5, name: "Vikram Singh", points: 12900, rareStamps: 17, avatar: "/vikram.jpeg?height=80&width=80&text=VS" },
 ]
 
 export default function LeaderboardComponent() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
-      <Navbar2 />
+      <Navbar3 />
 
       <main 
         className="relative py-12 bg-cover bg-center bg-no-repeat"

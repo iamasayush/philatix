@@ -6,8 +6,8 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import Link from 'next/link'
-import Navbar2 from '@/components/Navbar2'
-import Footer2 from '@/components/Footer2'
+import Footer from '@/components/Footer'
+import Navbar3 from '@/components/Navbar3'
 
 export default function ForumPageComponent() {
   const forumCategories = [
@@ -32,7 +32,7 @@ export default function ForumPageComponent() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
       {/* Navigation Bar */}
-      <Navbar2/>
+      <Navbar3/>
 
       {/* Forum Header */}
       <header className="bg-[#34495E] text-white py-12">
@@ -40,14 +40,10 @@ export default function ForumPageComponent() {
           <h1 className="text-4xl font-serif font-bold mb-4">PhilatelyIndia Forum</h1>
           <p className="text-xl mb-8">Connect, discuss, and share your passion for stamps with fellow philatelists</p>
           <div className="flex space-x-4">
-            <Link href ="/sign-page">
             <Button className="bg-[#E67E22] hover:bg-[#D35400] text-white">Start a New Topic</Button>
-            </Link>
-            <Link href ="/sign-page">
             <Button className="bg-[#E67E22] hover:bg-[#D35400] text-white">
               View My Discussions
             </Button>
-            </Link>
           </div>
         </div>
       </header>
@@ -58,7 +54,6 @@ export default function ForumPageComponent() {
           {/* Forum Categories */}
           <div className="lg:col-span-2">
             <h2 className="text-2xl font-serif font-bold mb-6">Forum Categories</h2>
-            <Link href = "/sign-page">
             <div className="space-y-4">
               {forumCategories.map((category, index) => (
                 <Card key={index} className="hover:shadow-md transition-shadow duration-300">
@@ -69,7 +64,7 @@ export default function ForumPageComponent() {
                         <div>
                           <h3 className="font-semibold text-lg">{category.name}</h3>
                           <p className="text-sm text-gray-600">
-                            {category.topics} topics · {category.posts} posts
+                            {category.topics} topics {category.posts} posts
                           </p>
                         </div>
                       </div>
@@ -79,7 +74,6 @@ export default function ForumPageComponent() {
                 </Card>
               ))}
             </div>
-            </Link>
           </div>
 
           {/* Sidebar */}
@@ -99,7 +93,6 @@ export default function ForumPageComponent() {
               <CardHeader>
                 <CardTitle className="text-xl font-serif">Pinned Topics</CardTitle>
               </CardHeader>
-              
               <CardContent>
                 <ul className="space-y-4">
                   {pinnedTopics.map((topic, index) => (
@@ -141,24 +134,20 @@ export default function ForumPageComponent() {
                       </p>
                       <p className="text-xs text-gray-500 mt-1">Last post: {discussion.lastPost}</p>
                     </div>
-                    <Link href = "/sign-page">
                     <Button variant="outline" size="sm">View Topic</Button>
-                    </Link>
                   </div>
                 </CardContent>
               </Card>
             ))}
           </div>
           <div className="mt-8 text-center">
-          <Link href = "/sign-page">
             <Button variant="outline">View More Discussions</Button>
-            </Link>
           </div>
         </div>
       </main>
 
       {/* Footer */}
-      <Footer2/>
+      <Footer/>
     </div>
   )
 }

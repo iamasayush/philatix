@@ -8,6 +8,8 @@ import { Badge } from "@/components/ui/badge"
 import { Trophy, Star, Award } from 'lucide-react'
 import Footer from '@/components/Footer'
 import Navbar from '@/components/Navbar'
+import Navbar3 from '@/components/Navbar3'
+import Navbar4 from '@/components/Navbar4'
 
 // Mock data for the leaderboard
 const leaderboardData = [
@@ -21,7 +23,7 @@ const leaderboardData = [
 export default function LeaderboardComponent() {
   return (
     <div className="min-h-screen bg-[#F5F3EF] text-[#2C3E50]">
-      <Navbar />
+      <Navbar4 />
 
       <main 
         className="relative py-12 bg-cover bg-center bg-no-repeat"
